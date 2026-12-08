@@ -1,0 +1,41 @@
+import TopBar from '../components/TopBar.jsx';
+import Header from '../components/Header.jsx';
+import Hero from '../components/Hero.jsx';
+import TrustStrip from '../components/TrustStrip.jsx';
+import Services from '../components/Services.jsx';
+import HowItWorks from '../components/HowItWorks.jsx';
+import BedSoreCare from '../components/BedSoreCare.jsx';
+import Team from '../components/Team.jsx';
+import OurPromise from '../components/OurPromise.jsx';
+import ServiceAreas from '../components/ServiceAreas.jsx';
+import Faq from '../components/Faq.jsx';
+import Booking from '../components/Booking.jsx';
+import Footer from '../components/Footer.jsx';
+import FloatingActions from '../components/FloatingActions.jsx';
+import useReveal from '../hooks/useReveal.js';
+
+// The order of sections on the home page. Reorder or remove lines here.
+export default function HomePage() {
+  useReveal();
+
+  return (
+    <>
+      <TopBar />
+      <Header />
+      <main>
+        <Hero />
+        <TrustStrip />
+        <Services />
+        <HowItWorks />
+        <BedSoreCare />
+        <Team />
+        <OurPromise />
+        <ServiceAreas />
+        <Faq />
+        <Booking />
+      </main>
+      <Footer />
+      <FloatingActions />
+    </>
+  );
+}
