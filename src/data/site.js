@@ -14,6 +14,36 @@ export const site = {
   emergencyNumber: '108',
 };
 
+/*
+ * BUSINESS DETAILS THAT BUILD TRUST.
+ * Fill these in with REAL information only. Anything left empty ('' or [])
+ * is simply not shown on the site, so nothing fake ever appears.
+ */
+export const business = {
+  // Registered / legal name, if different from the brand, e.g. 'The Wound Heal Healthcare Services'
+  legalName: '',
+  // Office or clinic address, e.g. 'Shop 4, Example Complex, Kothrud, Pune 411038'
+  address: '',
+  // Google Maps link to the address above
+  mapUrl: '',
+  // Hours patients can call, e.g. 'Mon–Sat, 8:00 am – 8:00 pm'
+  hours: '',
+  // Registration shown in the footer, e.g. 'Udyam Reg. No. UDYAM-MH-26-0000000'
+  registration: '',
+  // Link to your Google Business reviews, e.g. 'https://g.page/r/XXXX/review'
+  reviewsUrl: '',
+  // Year you started, e.g. 2023. Shown as "Serving Pune since 2023".
+  since: '',
+};
+
+/*
+ * PATIENT / FAMILY REVIEWS.
+ * Only add real reviews, with the person's permission (Google reviews you can quote are ideal).
+ * The section stays hidden while this list is empty. Example:
+ *   { quote: 'The nurse came daily for my father’s bed sore…', name: 'Priya S.', detail: 'Daughter of patient, Kothrud' },
+ */
+export const testimonials = [];
+
 // Phone lines. `whatsapp` is the number in international format without "+".
 export const phones = {
   nursing: {
@@ -128,6 +158,8 @@ export const bedSoreStages = [
   { stage: '3+', title: 'Full-thickness wound', items: ['Advanced wound care', 'Debridement as advised', 'Negative pressure therapy', 'Infection control', 'Full healing plan'] },
 ];
 
+// Team. Optional per person: `photo: '/team/kelkar.jpg'` (put the image in public/team/).
+// A real photo of each person makes a big difference to trust.
 export const team = [
   { initials: 'DK', name: 'Dr. Kelkar', role: 'Head of Medicine · MD (Medicine)', bio: "Oversees medication management and reviews each patient's progress with the team, combining medical knowledge with compassion." },
   { initials: 'DW', name: 'Dr. Walture', role: 'General Physician', bio: "Examines patients, keeps daily health records and decides the next steps in treatment based on each person's needs." },
@@ -137,10 +169,23 @@ export const team = [
 
 export const modalities = ['TENS', 'IFT (Interferential Therapy)', 'Muscle Stimulation', 'PEMF Therapy', 'Exercise & Gait Training'];
 
-export const promises = [
-  { title: 'Dignity first', text: 'Every patient is treated with patience, privacy and respect.' },
-  { title: 'Safe, clinical practice', text: 'Sterile technique and treatment only as advised by the doctor.' },
-  { title: 'Honest communication', text: 'Clear updates on progress, and costs explained upfront.' },
+// "Our care standards": how every visit is carried out.
+export const careStandards = [
+  { icon: 'shield', title: 'Sterile dressing technique', text: 'Clean hands, gloves and sterile materials for every wound we touch, to keep infection out.' },
+  { icon: 'clipboard', title: "Only as your doctor advises", text: "IVs, injections and medicines are given strictly as prescribed by the patient's treating doctor." },
+  { icon: 'activity', title: 'Progress you can see', text: 'We track how the wound or recovery is changing and keep you and the doctor informed.' },
+  { icon: 'heart', title: 'Dignity and privacy', text: 'Patients are treated with patience and respect, and their information stays confidential.' },
+  { icon: 'users', title: 'Families kept involved', text: 'We explain what we are doing and show caregivers how to help between visits.' },
+  { icon: 'rupee', title: 'No surprise charges', text: `A ${site.visitFee} visit fee, and any extra cost is explained before treatment begins.` },
+];
+
+// "Why care at home" comparison.
+export const homeVsHospital = [
+  { point: 'Travel for the patient', home: 'None, we come to you', away: 'Every visit, often painful for bedridden patients' },
+  { point: 'Waiting time', home: 'Visit at an agreed time', away: 'Queues at the clinic or OPD' },
+  { point: 'Surroundings', home: 'Familiar and comfortable', away: 'Crowded waiting areas' },
+  { point: 'Family involvement', home: 'Family can watch and learn care', away: 'Limited' },
+  { point: 'Cost of a visit', home: `${site.visitFee} home visit, explained upfront`, away: 'Consultation plus travel and attendant costs' },
 ];
 
 export const areas = ['Pune City', 'Pimpri-Chinchwad', 'Hinjewadi', 'Kothrud', 'Wakad'];

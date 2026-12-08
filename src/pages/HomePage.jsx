@@ -6,7 +6,9 @@ import Services from '../components/Services.jsx';
 import HowItWorks from '../components/HowItWorks.jsx';
 import BedSoreCare from '../components/BedSoreCare.jsx';
 import Team from '../components/Team.jsx';
-import OurPromise from '../components/OurPromise.jsx';
+import CareStandards from '../components/CareStandards.jsx';
+import WhyHomeCare from '../components/WhyHomeCare.jsx';
+import Testimonials from '../components/Testimonials.jsx';
 import ServiceAreas from '../components/ServiceAreas.jsx';
 import Faq from '../components/Faq.jsx';
 import Booking from '../components/Booking.jsx';
@@ -28,10 +30,12 @@ export default function HomePage() {
         <Hero />
         <TrustStrip />
         <Services />
-        <HowItWorks />
+        <WhyHomeCare />
         <BedSoreCare />
+        <CareStandards />
         <Team />
-        <OurPromise />
+        <Testimonials />
+        <HowItWorks />
         <ServiceAreas />
         <Faq />
         <Booking />

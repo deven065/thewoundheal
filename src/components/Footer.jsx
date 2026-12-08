@@ -1,5 +1,5 @@
 import Icon from './Icon.jsx';
-import { emails, phones, site } from '../data/site.js';
+import { business, emails, phones, site } from '../data/site.js';
 
 const serviceLinks = [
   { href: '#services', label: 'Wound Dressing & Debridement' },
@@ -11,6 +11,7 @@ const serviceLinks = [
 
 const companyLinks = [
   { href: '#team', label: 'Our Team' },
+  { href: '#standards', label: 'Our Care Standards' },
   { href: '#how-it-works', label: 'How It Works' },
   { href: '#areas', label: 'Service Areas' },
   { href: '#faq', label: 'FAQ' },
@@ -30,6 +31,13 @@ export default function Footer({ compact = false }) {
               <div className="footer-brand">
                 <img src={site.logo} alt={site.name} width="121" height="64" />
                 <p>Wound care, nursing and physiotherapy at home across Pune, by a trained and doctor-guided team.</p>
+                {(business.address || business.hours || business.registration) && (
+                  <ul className="footer-facts">
+                    {business.address && <li><Icon name="pin" />{business.address}</li>}
+                    {business.hours && <li><Icon name="clock" />{business.hours}</li>}
+                    {business.registration && <li><Icon name="award" />{business.registration}</li>}
+                  </ul>
+                )}
               </div>
               <div>
                 <h4>Services</h4>
@@ -57,7 +65,7 @@ export default function Footer({ compact = false }) {
           </>
         )}
         <div className="footer-bottom" style={compact ? { marginTop: 0 } : undefined}>
-          <span>&copy; {year} {site.name} ({site.domain}). All rights reserved.</span>
+          <span>&copy; {year} {business.legalName || site.name} ({site.domain}). All rights reserved.</span>
           {compact ? <a href="/">Home</a> : <a href="/privacy-policy">Privacy Policy</a>}
         </div>
       </div>

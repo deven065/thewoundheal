@@ -1,5 +1,5 @@
 import Icon from './Icon.jsx';
-import { phones, site } from '../data/site.js';
+import { areas, business, phones, services, site, team } from '../data/site.js';
 
 function LineCard({ line, icon, color }) {
   return (
@@ -12,6 +12,8 @@ function LineCard({ line, icon, color }) {
 }
 
 export default function Hero() {
+  const lead = team[0];
+
   return (
     <section className="hero" id="home">
       <div className="container hero-grid">
@@ -31,11 +33,21 @@ export default function Hero() {
             <a href="#services" className="btn btn-outline">View Our Services</a>
           </div>
 
-          <ul className="hero-assurances">
-            <li><Icon name="shield" />Trained nursing staff</li>
-            <li><Icon name="clipboard" />As per doctor's advice</li>
-            <li><Icon name="rupee" />Clear pricing</li>
-          </ul>
+          <dl className="hero-facts">
+            <div><dt>{site.visitFee}</dt><dd>per home visit</dd></div>
+            <div><dt>{services.length}</dt><dd>home-care services</dd></div>
+            <div><dt>{areas.length}</dt><dd>areas across {site.city}</dd></div>
+            {business.since && <div><dt>Since {business.since}</dt><dd>serving {site.city}</dd></div>}
+          </dl>
+
+          {lead && (
+            <div className="hero-lead-doc">
+              {lead.photo
+                ? <img className="mini-avatar" src={lead.photo} alt="" width="44" height="44" />
+                : <span className="mini-avatar" aria-hidden="true">{lead.initials}</span>}
+              <p>Care overseen by <strong>{lead.name}</strong>, {lead.role.split('·').pop().trim()}, with a team of nurses and physiotherapists.</p>
+            </div>
+          )}
         </div>
 
         <aside className="hero-card" aria-label={`Contact ${site.name}`}>

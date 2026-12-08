@@ -13,7 +13,11 @@ export default function Team() {
         <div className="team-grid">
           {team.map((m) => (
             <article className="member reveal" key={m.name}>
-              <div className="avatar" aria-hidden="true">{m.initials}</div>
+              {m.photo ? (
+                <img className="avatar avatar-photo" src={m.photo} alt={m.name} width="96" height="96" loading="lazy" />
+              ) : (
+                <div className="avatar" aria-hidden="true">{m.initials}</div>
+              )}
               <h3>{m.name}</h3>
               <div className="role">{m.role}</div>
               <p>{m.bio}</p>

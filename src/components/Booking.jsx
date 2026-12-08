@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Icon from './Icon.jsx';
 import SectionHead from './SectionHead.jsx';
-import { areas, bookingServices, emails, phones, site } from '../data/site.js';
+import { areas, bookingServices, business, emails, phones, site } from '../data/site.js';
 
 const emptyForm = { name: '', phone: '', service: '', area: '', address: '', details: '' };
 
@@ -22,11 +22,17 @@ function buildWhatsAppLink(form) {
   return `https://wa.me/${number}?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
-function ContactItem({ href, icon, color, label, value }) {
-  return (
-    <a className="contact-item" href={href}>
+function ContactItem({ href, icon, color, label, value, external }) {
+  const body = (
+    <>
       <span className={`line-icon ${color}`}><Icon name={icon} /></span>
       <span><small>{label}</small><strong>{value}</strong></span>
+    </>
+  );
+  if (!href) return <div className="contact-item">{body}</div>;
+  return (
+    <a className="contact-item" href={href} {...(external ? { target: '_blank', rel: 'noopener' } : {})}>
+      {body}
     </a>
   );
 }
@@ -59,6 +65,10 @@ export default function Booking() {
             <ContactItem href={`tel:${phones.physio.tel}`} icon="phone" color="green" label={phones.physio.label} value={phones.physio.display} />
             <ContactItem href={`mailto:${emails.care.address}`} icon="mail" color="blue" label={emails.care.label} value={emails.care.address} />
             <ContactItem href={`mailto:${emails.support.address}`} icon="mail" color="green" label={emails.support.label} value={emails.support.address} />
+            {business.hours && <ContactItem icon="clock" color="blue" label="Call us" value={business.hours} />}
+            {business.address && (
+              <ContactItem href={business.mapUrl} external icon="pin" color="green" label="Our office" value={business.address} />
+            )}
           </div>
         </div>
 

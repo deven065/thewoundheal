@@ -3,7 +3,7 @@ import { steps } from '../data/site.js';
 
 export default function HowItWorks() {
   return (
-    <section className="section section-soft" id="how-it-works">
+    <section className="section" id="how-it-works">
       <div className="container">
         <SectionHead
           kicker="How it works"
