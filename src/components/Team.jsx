@@ -11,15 +11,21 @@ function Avatar({ member }) {
 }
 
 export default function Team() {
+  const single = team.length === 1;
+
   return (
     <section className="section section-soft" id="team">
       <div className="container">
         <SectionHead
           kicker="Our team"
-          title="The people behind your care"
-          text="Medicine, diagnosis, nursing and rehabilitation work together, so every patient gets a plan that is reviewed as a team."
+          title={single ? 'Who coordinates your care' : 'The people behind your care'}
+          text={
+            single
+              ? 'Behind every home visit is a team of nurses and physiotherapists, coordinated so that each patient gets consistent, well-supervised care.'
+              : 'Medicine, diagnosis, nursing and rehabilitation work together, so every patient gets a plan that is reviewed as a team.'
+          }
         />
-        <div className="team-grid">
+        <div className={`team-grid${single ? ' single' : ''}`}>
           {team.map((m) => {
             // Named members: name as title, role underneath. Unnamed: role as title, credential underneath.
             const title = m.name || m.role;
@@ -27,9 +33,11 @@ export default function Team() {
             return (
               <article className="member reveal" key={m.role}>
                 <Avatar member={m} />
-                <h3>{title}</h3>
-                {subtitle && <div className="role">{subtitle}</div>}
-                <p>{m.bio}</p>
+                <div className="member-text">
+                  <h3>{title}</h3>
+                  {subtitle && <div className="role">{subtitle}</div>}
+                  <p>{m.bio}</p>
+                </div>
               </article>
             );
           })}

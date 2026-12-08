@@ -44,10 +44,9 @@ export default function Hero() {
             <div className="hero-lead-doc">
               {lead.photo
                 ? <img className="mini-avatar" src={lead.photo} alt="" width="44" height="44" />
-                : <span className="mini-avatar" aria-hidden="true"><Icon name={lead.icon || 'steth'} /></span>}
+                : <span className="mini-avatar" aria-hidden="true">{lead.initials}</span>}
               <p>
-                Care overseen by our <strong>{lead.role}{lead.credential ? `, ${lead.credential}` : ''}</strong>,
-                with a team of nurses and physiotherapists.
+                Care coordinated by <strong>{lead.name}</strong>, {lead.role}, with a team of nurses and physiotherapists.
               </p>
             </div>
           )}

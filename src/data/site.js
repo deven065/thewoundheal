@@ -77,7 +77,7 @@ export const navLinks = [
 ];
 
 export const trustPoints = [
-  { icon: 'users', title: 'Doctor-led team', text: 'Medicine, general physician and physiotherapy experts guide care.' },
+  { icon: 'users', title: 'Trained nursing staff', text: 'Nurses and physiotherapists experienced in home care and wound management.' },
   { icon: 'clipboard', title: 'Prescription-based', text: 'IVs, injections and medicines only as advised by the treating doctor.' },
   { icon: 'shield', title: 'Hygienic practice', text: 'Sterile dressing technique and infection-prevention at every visit.' },
   { icon: 'rupee', title: 'Transparent fees', text: `${site.visitFee} home visit. Any extra cost is explained before treatment.` },
@@ -162,9 +162,6 @@ export const bedSoreStages = [
 // `name` is optional: without it, the card shows the role as its title and `icon` as its picture.
 // Optional per person: `credential` (shown under the title) and `photo: '/team/name.jpg'` (put it in public/team/).
 export const team = [
-  { icon: 'steth', role: 'Head of Medicine', credential: 'MD (Medicine)', bio: "Oversees medication management and reviews each patient's progress with the team, combining medical knowledge with compassion." },
-  { icon: 'clipboard', role: 'General Physician', bio: "Examines patients, keeps daily health records and decides the next steps in treatment based on each person's needs." },
-  { icon: 'activity', role: 'Head Physiotherapist', bio: "Assesses muscles, movement and pain, then builds a personal physiotherapy plan for stroke, Parkinson's and surgical patients." },
   { initials: 'MK', name: 'Mr. Kharpude', role: 'Head of Administration', bio: 'Coordinates the nursing team, staff training, safe storage of medicines and supplies, and the quality of every service.' },
 ];
 
