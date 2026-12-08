@@ -158,12 +158,13 @@ export const bedSoreStages = [
   { stage: '3+', title: 'Full-thickness wound', items: ['Advanced wound care', 'Debridement as advised', 'Negative pressure therapy', 'Infection control', 'Full healing plan'] },
 ];
 
-// Team. Optional per person: `photo: '/team/kelkar.jpg'` (put the image in public/team/).
-// A real photo of each person makes a big difference to trust.
+// Team.
+// `name` is optional: without it, the card shows the role as its title and `icon` as its picture.
+// Optional per person: `credential` (shown under the title) and `photo: '/team/name.jpg'` (put it in public/team/).
 export const team = [
-  { initials: 'DK', name: 'Dr. Kelkar', role: 'Head of Medicine · MD (Medicine)', bio: "Oversees medication management and reviews each patient's progress with the team, combining medical knowledge with compassion." },
-  { initials: 'DW', name: 'Dr. Walture', role: 'General Physician', bio: "Examines patients, keeps daily health records and decides the next steps in treatment based on each person's needs." },
-  { initials: 'DA', name: 'Dr. Ashish', role: 'Head Physiotherapist', bio: "Assesses muscles, movement and pain, then builds a personal physiotherapy plan for stroke, Parkinson's and surgical patients." },
+  { icon: 'steth', role: 'Head of Medicine', credential: 'MD (Medicine)', bio: "Oversees medication management and reviews each patient's progress with the team, combining medical knowledge with compassion." },
+  { icon: 'clipboard', role: 'General Physician', bio: "Examines patients, keeps daily health records and decides the next steps in treatment based on each person's needs." },
+  { icon: 'activity', role: 'Head Physiotherapist', bio: "Assesses muscles, movement and pain, then builds a personal physiotherapy plan for stroke, Parkinson's and surgical patients." },
   { initials: 'MK', name: 'Mr. Kharpude', role: 'Head of Administration', bio: 'Coordinates the nursing team, staff training, safe storage of medicines and supplies, and the quality of every service.' },
 ];
 

@@ -1,5 +1,14 @@
+import Icon from './Icon.jsx';
 import SectionHead from './SectionHead.jsx';
 import { modalities, team } from '../data/site.js';
+
+function Avatar({ member }) {
+  if (member.photo) {
+    return <img className="avatar avatar-photo" src={member.photo} alt={member.name || member.role} width="96" height="96" loading="lazy" />;
+  }
+  if (member.initials) return <div className="avatar" aria-hidden="true">{member.initials}</div>;
+  return <div className="avatar avatar-icon" aria-hidden="true"><Icon name={member.icon || 'users'} /></div>;
+}
 
 export default function Team() {
   return (
@@ -11,18 +20,19 @@ export default function Team() {
           text="Medicine, diagnosis, nursing and rehabilitation work together, so every patient gets a plan that is reviewed as a team."
         />
         <div className="team-grid">
-          {team.map((m) => (
-            <article className="member reveal" key={m.name}>
-              {m.photo ? (
-                <img className="avatar avatar-photo" src={m.photo} alt={m.name} width="96" height="96" loading="lazy" />
-              ) : (
-                <div className="avatar" aria-hidden="true">{m.initials}</div>
-              )}
-              <h3>{m.name}</h3>
-              <div className="role">{m.role}</div>
-              <p>{m.bio}</p>
-            </article>
-          ))}
+          {team.map((m) => {
+            // Named members: name as title, role underneath. Unnamed: role as title, credential underneath.
+            const title = m.name || m.role;
+            const subtitle = m.name ? [m.role, m.credential].filter(Boolean).join(' · ') : m.credential;
+            return (
+              <article className="member reveal" key={m.role}>
+                <Avatar member={m} />
+                <h3>{title}</h3>
+                {subtitle && <div className="role">{subtitle}</div>}
+                <p>{m.bio}</p>
+              </article>
+            );
+          })}
         </div>
 
         <div className="equipment reveal">
