@@ -14,7 +14,7 @@ const companyLinks = [
   { href: '#how-it-works', label: 'How It Works' },
   { href: '#areas', label: 'Service Areas' },
   { href: '#faq', label: 'FAQ' },
-  { href: '/privacy-policy.html', label: 'Privacy Policy' },
+  { href: '/privacy-policy', label: 'Privacy Policy' },
 ];
 
 // `compact` shows only the bottom row (used on the privacy policy page).
@@ -58,7 +58,7 @@ export default function Footer({ compact = false }) {
         )}
         <div className="footer-bottom" style={compact ? { marginTop: 0 } : undefined}>
           <span>&copy; {year} {site.name} ({site.domain}). All rights reserved.</span>
-          {compact ? <a href="/">Home</a> : <a href="/privacy-policy.html">Privacy Policy</a>}
+          {compact ? <a href="/">Home</a> : <a href="/privacy-policy">Privacy Policy</a>}
         </div>
       </div>
     </footer>

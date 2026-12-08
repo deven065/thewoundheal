@@ -13,10 +13,12 @@ import Booking from '../components/Booking.jsx';
 import Footer from '../components/Footer.jsx';
 import FloatingActions from '../components/FloatingActions.jsx';
 import useReveal from '../hooks/useReveal.js';
+import useCleanAnchors from '../hooks/useCleanAnchors.js';
 
 // The order of sections on the home page. Reorder or remove lines here.
 export default function HomePage() {
   useReveal();
+  useCleanAnchors();
 
   return (
     <>
