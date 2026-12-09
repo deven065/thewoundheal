@@ -18,7 +18,7 @@ export default function Team() {
       <div className="container">
         <SectionHead
           kicker="About us"
-          title={single ? 'Meet the founder' : 'The people behind your care'}
+          title={single ? `Meet ${team[0].name}` : 'The people behind your care'}
           text={
             single
               ? 'When you call The Wound Heal, you speak directly to the person responsible for your care, not a call centre.'
@@ -31,7 +31,7 @@ export default function Team() {
             const title = m.name || m.role;
             const subtitle = m.name ? [m.role, m.credential].filter(Boolean).join(' · ') : m.credential;
             return (
-              <article className="member reveal" key={m.role}>
+              <article className="member reveal" key={m.name || m.role}>
                 <Avatar member={m} />
                 <div className="member-text">
                   <h3>{title}</h3>

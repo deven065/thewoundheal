@@ -44,10 +44,10 @@ export const business = {
  */
 export const testimonials = [];
 
-// The owner. His is the only name and number shown on the site.
-export const owner = { name: 'Mr. Kharpude', title: 'Founder' };
+// The person behind the site. His is the only name and number shown on the site.
+export const owner = { name: 'Dr. Kharpude' };
 
-// The one contact number shown on the site (calls and WhatsApp) — Mr. Kharpude's.
+// The one contact number shown on the site (calls and WhatsApp) — Dr. Kharpude's.
 // `whatsapp` is the number in international format without "+".
 export const phones = {
   main: {
@@ -155,10 +155,9 @@ export const bedSoreStages = [
 // Optional per person: `credential` (shown under the title) and `photo: '/team/name.jpg'` (put it in public/team/).
 export const team = [
   {
-    initials: 'MK',
+    initials: 'DK',
     name: owner.name,
-    role: owner.title,
-    bio: 'Mr. Kharpude runs The Wound Heal. He takes every call himself, matches each patient with the right nurse or physiotherapist, and follows up with the family until the care is complete. He also looks after staff training, hygiene and the quality of every visit.',
+    bio: 'Dr. Kharpude leads the care at The Wound Heal. He takes every call himself, matches each patient with the right nurse or physiotherapist, and follows up with the family until the care is complete. He also looks after staff training, hygiene and the quality of every visit.',
   },
 ];
 
@@ -188,7 +187,7 @@ export const areas = ['Pune City', 'Pimpri-Chinchwad', 'Hinjewadi', 'Kothrud', '
 export const faqs = [
   {
     q: 'Who will I speak to when I call?',
-    a: `${owner.name}, the founder of ${site.name}. He handles every enquiry personally, understands the patient's needs and arranges the visit.`,
+    a: `${owner.name} himself. He handles every enquiry personally, understands the patient's needs and arranges the visit.`,
   },
   {
     q: 'How much does a home visit cost?',

@@ -46,7 +46,7 @@ export default function Hero() {
                 ? <img className="mini-avatar" src={lead.photo} alt="" width="44" height="44" />
                 : <span className="mini-avatar" aria-hidden="true">{lead.initials}</span>}
               <p>
-                Founded and run by <strong>{lead.name}</strong>, who personally handles every booking, with a team of trained nurses and physiotherapists.
+                Care led by <strong>{lead.name}</strong>, who personally handles every booking, with a team of trained nurses and physiotherapists.
               </p>
             </div>
           )}

@@ -30,7 +30,7 @@ export default function Footer({ compact = false }) {
             <div className="footer-grid">
               <div className="footer-brand">
                 <img src={site.logo} alt={site.name} width="121" height="64" />
-                <p>Wound dressing, nursing and physiotherapy at home across Pune. Founded and run by {owner.name}.</p>
+                <p>Wound dressing, nursing and physiotherapy at home across Pune. Care led by {owner.name}.</p>
                 {(business.address || business.hours || business.registration) && (
                   <ul className="footer-facts">
                     {business.address && <li><Icon name="pin" />{business.address}</li>}
