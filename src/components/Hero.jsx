@@ -58,8 +58,7 @@ export default function Hero() {
             <p>Tell us about the patient and we'll arrange the right nurse or therapist.</p>
           </div>
           <div className="hero-card-body">
-            <LineCard line={phones.nursing} icon="medical" color="blue" />
-            <LineCard line={phones.physio} icon="activity" color="green" />
+            <LineCard line={phones.main} icon="phone" color="blue" />
             <div className="fee-row">
               <span>Home visit fee</span>
               <strong>{site.visitFee}</strong>

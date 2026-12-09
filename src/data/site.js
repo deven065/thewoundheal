@@ -44,21 +44,15 @@ export const business = {
  */
 export const testimonials = [];
 
-// Phone lines. `whatsapp` is the number in international format without "+".
+// The one contact number shown on the site (calls and WhatsApp).
+// `whatsapp` is the number in international format without "+".
 export const phones = {
-  nursing: {
-    label: 'Wound, bed sore & nursing',
-    short: 'Nursing',
+  main: {
+    label: 'Call or WhatsApp',
+    short: 'Call',
     display: '+91 98348 49971',
     tel: '+919834849971',
     whatsapp: '919834849971',
-  },
-  physio: {
-    label: 'Physiotherapy',
-    short: 'Physio',
-    display: '+91 85518 62119',
-    tel: '+918551862119',
-    whatsapp: '918551862119',
   },
 };
 
@@ -91,7 +85,7 @@ export const services = [
     title: 'Wound Dressing & Debridement',
     text: 'Careful cleaning and dressing to help wounds heal faster and stay free of infection.',
     items: ['Daily or weekly dressing changes', 'Wound debridement', 'Diabetic foot care', 'Burns and chronic wounds'],
-    cta: { phone: 'nursing' },
+    cta: { phone: 'main' },
   },
   {
     icon: 'bed',
@@ -107,7 +101,7 @@ export const services = [
     title: 'Nursing Care at Home',
     text: "Skilled nursing procedures carried out at home, following the treating doctor's orders.",
     items: ['IV fluids and injections', 'Catheter and tube care', "RT (Ryle's tube) insertion", 'Sponging and personal hygiene'],
-    cta: { phone: 'nursing' },
+    cta: { phone: 'main' },
   },
   {
     icon: 'scissors',
@@ -123,7 +117,7 @@ export const services = [
     title: 'Physiotherapy at Home',
     text: 'An individual plan built after assessing muscle strength, movement range and pain.',
     items: ['Post-stroke rehabilitation', "Parkinson's disease care", 'Walking and mobility training', 'Breathing exercises and pain relief'],
-    cta: { phone: 'physio' },
+    cta: { phone: 'main' },
   },
   {
     icon: 'heart',
@@ -135,14 +129,14 @@ export const services = [
   },
 ];
 
-// Options shown in the booking form. `line` picks which WhatsApp number receives it.
+// Options shown in the booking form (requests go to the WhatsApp number above).
 export const bookingServices = [
-  { value: 'Wound dressing / debridement', line: 'nursing' },
-  { value: 'Bed sore treatment', line: 'nursing' },
-  { value: 'Nursing care (IV, injections, catheter)', line: 'nursing' },
-  { value: 'Post-operative care', line: 'nursing' },
-  { value: 'Physiotherapy', line: 'physio' },
-  { value: 'Elderly / bedridden care', line: 'nursing' },
+  { value: 'Wound dressing / debridement' },
+  { value: 'Bed sore treatment' },
+  { value: 'Nursing care (IV, injections, catheter)' },
+  { value: 'Post-operative care' },
+  { value: 'Physiotherapy' },
+  { value: 'Elderly / bedridden care' },
 ];
 
 export const steps = [

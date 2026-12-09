@@ -11,7 +11,7 @@ export default function ServiceAreas() {
           {areas.map((a) => <li key={a}><Icon name="pin" />{a}</li>)}
         </ul>
         <p className="areas-note">
-          Not sure if we cover your area? Call <a href={`tel:${phones.nursing.tel}`}>{phones.nursing.display}</a> and we'll check for you.
+          Not sure if we cover your area? Call <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a> and we'll check for you.
         </p>
       </div>
     </section>

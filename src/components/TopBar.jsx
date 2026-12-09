@@ -13,8 +13,7 @@ export default function TopBar() {
           </span>
         </div>
         <div className="topbar-items">
-          <span>Nursing &amp; wound care <a href={`tel:${phones.nursing.tel}`}>{phones.nursing.display}</a></span>
-          <span className="hide-sm">Physiotherapy <a href={`tel:${phones.physio.tel}`}>{phones.physio.display}</a></span>
+          <span><Icon name="phone" />Call or WhatsApp <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a></span>
         </div>
       </div>
     </div>

@@ -39,8 +39,8 @@ export default function Header() {
         </nav>
 
         <div className="header-cta">
-          <a href={`tel:${phones.nursing.tel}`} className="btn btn-outline">
-            <Icon name="phone" />{phones.nursing.display.replace('+91 ', '')}
+          <a href={`tel:${phones.main.tel}`} className="btn btn-outline">
+            <Icon name="phone" />{phones.main.display.replace('+91 ', '')}
           </a>
           <a href="#book" className="btn btn-primary">Book a Home Visit</a>
           <button

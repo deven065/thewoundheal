@@ -18,8 +18,8 @@ function cleanUrlsInDev() {
   };
   return {
     name: 'clean-urls-in-dev',
-    configureServer: (server) => server.middlewares.use(rewrite),
-    configurePreviewServer: (server) => server.middlewares.use(rewrite),
+    configureServer(server) { server.middlewares.use(rewrite); },
+    configurePreviewServer(server) { server.middlewares.use(rewrite); },
   };
 }
 

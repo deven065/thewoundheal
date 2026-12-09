@@ -50,8 +50,7 @@ export default function Footer({ compact = false }) {
               <div>
                 <h4>Contact</h4>
                 <ul className="footer-contact">
-                  <li><Icon name="phone" /><span>Nursing &amp; wound care<br /><a href={`tel:${phones.nursing.tel}`}>{phones.nursing.display}</a></span></li>
-                  <li><Icon name="phone" /><span>Physiotherapy<br /><a href={`tel:${phones.physio.tel}`}>{phones.physio.display}</a></span></li>
+                  <li><Icon name="phone" /><span>Call or WhatsApp<br /><a href={`tel:${phones.main.tel}`}>{phones.main.display}</a></span></li>
                   <li><Icon name="mail" /><a href={`mailto:${emails.care.address}`}>{emails.care.address}</a></li>
                   <li><Icon name="mail" /><a href={`mailto:${emails.support.address}`}>{emails.support.address}</a></li>
                 </ul>

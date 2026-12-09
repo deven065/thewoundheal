@@ -19,11 +19,11 @@ export default function BedSoreCare() {
             <Icon name="alert" />
             <p>
               <strong>Don't wait.</strong> If you notice redness that doesn't fade, broken skin, discharge or a bad
-              smell on a bedridden patient, call us on <a href={`tel:${phones.nursing.tel}`}>{phones.nursing.display}</a>.
+              smell on a bedridden patient, call us on <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a>.
             </p>
           </div>
           <div style={{ marginTop: '1.6rem' }}>
-            <a href={`tel:${phones.nursing.tel}`} className="btn btn-primary"><Icon name="phone" />Call a Bed Sore Nurse</a>
+            <a href={`tel:${phones.main.tel}`} className="btn btn-primary"><Icon name="phone" />Call a Bed Sore Nurse</a>
           </div>
         </div>
 

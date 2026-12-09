@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
         <h2>Contact</h2>
         <p>
           Questions about this policy: <a href={`mailto:${emails.support.address}`}>{emails.support.address}</a> or{' '}
-          <a href={`tel:${phones.nursing.tel}`}>{phones.nursing.display}</a>.
+          <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a>.
         </p>
       </main>
 

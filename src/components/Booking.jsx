@@ -17,9 +17,7 @@ function buildWhatsAppLink(form) {
   if (form.address) lines.push(`Address: ${form.address}`);
   lines.push(`Patient condition: ${form.details}`);
 
-  const option = bookingServices.find((s) => s.value === form.service);
-  const number = phones[option?.line ?? 'nursing'].whatsapp;
-  return `https://wa.me/${number}?text=${encodeURIComponent(lines.join('\n'))}`;
+  return `https://wa.me/${phones.main.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
 function ContactItem({ href, icon, color, label, value, external }) {
@@ -61,8 +59,7 @@ export default function Booking() {
             text="Fill in the form and it will open WhatsApp with your details ready to send. Prefer to talk? Call us directly."
           />
           <div className="contact-list">
-            <ContactItem href={`tel:${phones.nursing.tel}`} icon="phone" color="blue" label={`${phones.nursing.label} care`} value={phones.nursing.display} />
-            <ContactItem href={`tel:${phones.physio.tel}`} icon="phone" color="green" label={phones.physio.label} value={phones.physio.display} />
+            <ContactItem href={`tel:${phones.main.tel}`} icon="phone" color="blue" label={phones.main.label} value={phones.main.display} />
             <ContactItem href={`mailto:${emails.care.address}`} icon="mail" color="blue" label={emails.care.label} value={emails.care.address} />
             <ContactItem href={`mailto:${emails.support.address}`} icon="mail" color="green" label={emails.support.label} value={emails.support.address} />
             {business.hours && <ContactItem icon="clock" color="blue" label="Call us" value={business.hours} />}
