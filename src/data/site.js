@@ -44,11 +44,14 @@ export const business = {
  */
 export const testimonials = [];
 
-// The one contact number shown on the site (calls and WhatsApp).
+// The owner. His is the only name and number shown on the site.
+export const owner = { name: 'Mr. Kharpude', title: 'Founder' };
+
+// The one contact number shown on the site (calls and WhatsApp) — Mr. Kharpude's.
 // `whatsapp` is the number in international format without "+".
 export const phones = {
   main: {
-    label: 'Call or WhatsApp',
+    label: `Call ${owner.name}`,
     short: 'Call',
     display: '+91 98348 49971',
     tel: '+919834849971',
@@ -56,16 +59,11 @@ export const phones = {
   },
 };
 
-export const emails = {
-  care: { label: 'Patient care', address: 'care@thewoundheal.in' },
-  support: { label: 'Support & billing', address: 'support@thewoundheal.in' },
-};
-
 export const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#how-it-works', label: 'How It Works' },
   { href: '#bed-sore-care', label: 'Bed Sore Care' },
-  { href: '#team', label: 'Our Team' },
+  { href: '#team', label: 'About Us' },
   { href: '#faq', label: 'FAQ' },
   { href: '#book', label: 'Contact' },
 ];
@@ -82,9 +80,9 @@ export const services = [
   {
     icon: 'medical',
     color: 'blue',
-    title: 'Wound Dressing & Debridement',
-    text: 'Careful cleaning and dressing to help wounds heal faster and stay free of infection.',
-    items: ['Daily or weekly dressing changes', 'Wound debridement', 'Diabetic foot care', 'Burns and chronic wounds'],
+    title: 'Wound Dressing & Bandage Change',
+    text: 'Professional cleaning, dressing and bandaging at home, so wounds heal faster and stay free of infection.',
+    items: ['Regular dressing and bandage changes', 'Cuts, injuries and non-healing wounds', 'Diabetic foot and ulcer care', 'Burn wound dressing'],
     cta: { phone: 'main' },
   },
   {
@@ -108,7 +106,7 @@ export const services = [
     color: 'green',
     title: 'Post-Operative Care',
     text: 'Support after surgery so recovery at home is safe, comfortable and monitored.',
-    items: ['Surgical wound dressing', 'Stitch and staple removal', 'Monitoring and vitals', 'Pre- and post-op physiotherapy'],
+    items: ['Surgical wound dressing', 'Stitch and staple removal', 'Wound checks for signs of infection', 'Pre- and post-op physiotherapy'],
     cta: { href: '#book', label: 'Book a visit' },
   },
   {
@@ -131,7 +129,7 @@ export const services = [
 
 // Options shown in the booking form (requests go to the WhatsApp number above).
 export const bookingServices = [
-  { value: 'Wound dressing / debridement' },
+  { value: 'Wound dressing / bandage change' },
   { value: 'Bed sore treatment' },
   { value: 'Nursing care (IV, injections, catheter)' },
   { value: 'Post-operative care' },
@@ -140,8 +138,8 @@ export const bookingServices = [
 ];
 
 export const steps = [
-  { title: 'Call or WhatsApp us', text: "Share the patient's condition, location and any prescription or discharge summary." },
-  { title: 'We schedule a visit', text: 'We confirm a convenient time and assign the right nurse or physiotherapist.' },
+  { title: `Call or WhatsApp ${owner.name}`, text: "Share the patient's condition, location and any prescription or discharge summary." },
+  { title: 'We schedule a visit', text: `${owner.name} confirms a convenient time and assigns the right nurse or physiotherapist.` },
   { title: 'Assessment & treatment', text: "Our professional assesses the patient at home and starts care as per the doctor's advice." },
   { title: 'Follow-up until healed', text: 'Regular visits track progress, and we keep you and the doctor informed.' },
 ];
@@ -156,7 +154,12 @@ export const bedSoreStages = [
 // `name` is optional: without it, the card shows the role as its title and `icon` as its picture.
 // Optional per person: `credential` (shown under the title) and `photo: '/team/name.jpg'` (put it in public/team/).
 export const team = [
-  { initials: 'MK', name: 'Mr. Kharpude', role: 'Head of Administration', bio: 'Coordinates the nursing team, staff training, safe storage of medicines and supplies, and the quality of every service.' },
+  {
+    initials: 'MK',
+    name: owner.name,
+    role: owner.title,
+    bio: 'Mr. Kharpude runs The Wound Heal. He takes every call himself, matches each patient with the right nurse or physiotherapist, and follows up with the family until the care is complete. He also looks after staff training, hygiene and the quality of every visit.',
+  },
 ];
 
 export const modalities = ['TENS', 'IFT (Interferential Therapy)', 'Muscle Stimulation', 'PEMF Therapy', 'Exercise & Gait Training'];
@@ -184,6 +187,10 @@ export const areas = ['Pune City', 'Pimpri-Chinchwad', 'Hinjewadi', 'Kothrud', '
 
 export const faqs = [
   {
+    q: 'Who will I speak to when I call?',
+    a: `${owner.name}, the founder of ${site.name}. He handles every enquiry personally, understands the patient's needs and arranges the visit.`,
+  },
+  {
     q: 'How much does a home visit cost?',
     a: `The home visit fee is ${site.visitFee}. If the treatment needs dressing materials, medicines or other consumables, we will tell you the cost before using them.`,
   },
@@ -196,8 +203,8 @@ export const faqs = [
     a: `We visit homes across ${areas.slice(0, -1).join(', ')} and ${areas[areas.length - 1]}. If you are nearby but not listed, call us and we'll let you know.`,
   },
   {
-    q: 'How often will the nurse visit for wound or bed sore care?',
-    a: "It depends on the wound. Some need a daily dressing and others weekly. After the first assessment we'll recommend a schedule and adjust it as the wound heals.",
+    q: 'How often will the nurse visit for dressing or bed sore care?',
+    a: "It depends on the wound. Some need a fresh dressing and bandage daily, others every few days. After the first assessment we'll recommend a schedule and adjust it as the wound heals.",
   },
   {
     q: 'Is this a replacement for emergency care?',

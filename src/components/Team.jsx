@@ -17,11 +17,11 @@ export default function Team() {
     <section className="section section-soft" id="team">
       <div className="container">
         <SectionHead
-          kicker="Our team"
-          title={single ? 'Who coordinates your care' : 'The people behind your care'}
+          kicker="About us"
+          title={single ? 'Meet the founder' : 'The people behind your care'}
           text={
             single
-              ? 'Behind every home visit is a team of nurses and physiotherapists, coordinated so that each patient gets consistent, well-supervised care.'
+              ? 'When you call The Wound Heal, you speak directly to the person responsible for your care, not a call centre.'
               : 'Medicine, diagnosis, nursing and rehabilitation work together, so every patient gets a plan that is reviewed as a team.'
           }
         />

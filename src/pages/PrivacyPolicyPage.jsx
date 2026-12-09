@@ -1,5 +1,5 @@
 import Footer from '../components/Footer.jsx';
-import { emails, phones, site } from '../data/site.js';
+import { owner, phones, site } from '../data/site.js';
 
 export default function PrivacyPolicyPage() {
   return (
@@ -58,14 +58,13 @@ export default function PrivacyPolicyPage() {
 
         <h2>Your choices</h2>
         <p>
-          You can ask us to view, correct or delete your information at any time by writing to{' '}
-          <a href={`mailto:${emails.support.address}`}>{emails.support.address}</a>.
+          You can ask us to view, correct or delete your information at any time by contacting {owner.name} on{' '}
+          <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a>.
         </p>
 
         <h2>Contact</h2>
         <p>
-          Questions about this policy: <a href={`mailto:${emails.support.address}`}>{emails.support.address}</a> or{' '}
-          <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a>.
+          Questions about this policy: {owner.name}, <a href={`tel:${phones.main.tel}`}>{phones.main.display}</a> (call or WhatsApp).
         </p>
       </main>
 

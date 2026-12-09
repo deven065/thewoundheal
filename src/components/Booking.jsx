@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Icon from './Icon.jsx';
 import SectionHead from './SectionHead.jsx';
-import { areas, bookingServices, business, emails, phones, site } from '../data/site.js';
+import { areas, bookingServices, business, owner, phones, site } from '../data/site.js';
 
 const emptyForm = { name: '', phone: '', service: '', area: '', address: '', details: '' };
 
@@ -56,12 +56,11 @@ export default function Booking() {
             style={{ marginBottom: 0 }}
             kicker="Book a home visit"
             title="Tell us what the patient needs"
-            text="Fill in the form and it will open WhatsApp with your details ready to send. Prefer to talk? Call us directly."
+            text={`Fill in the form and it will open WhatsApp with your details ready to send. Prefer to talk? Call ${owner.name} directly.`}
           />
           <div className="contact-list">
             <ContactItem href={`tel:${phones.main.tel}`} icon="phone" color="blue" label={phones.main.label} value={phones.main.display} />
-            <ContactItem href={`mailto:${emails.care.address}`} icon="mail" color="blue" label={emails.care.label} value={emails.care.address} />
-            <ContactItem href={`mailto:${emails.support.address}`} icon="mail" color="green" label={emails.support.label} value={emails.support.address} />
+            <ContactItem href={`https://wa.me/${phones.main.whatsapp}`} external icon="chat" color="green" label={`WhatsApp ${owner.name}`} value={phones.main.display} />
             {business.hours && <ContactItem icon="clock" color="blue" label="Call us" value={business.hours} />}
             {business.address && (
               <ContactItem href={business.mapUrl} external icon="pin" color="green" label="Our office" value={business.address} />

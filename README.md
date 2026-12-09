@@ -21,7 +21,7 @@ npm run preview  # previews the built site
 
 | To change… | Edit |
 |---|---|
-| Phone numbers, emails, fee, services, team, FAQ, areas, steps | `src/data/site.js` (most edits happen here) |
+| Owner, phone number, fee, services, team, FAQ, areas, steps | `src/data/site.js` (most edits happen here) |
 | The order of sections on the home page | `src/pages/HomePage.jsx` |
 | One section's layout or wording | its file in `src/components/` |
 | Colours, spacing, fonts, mobile layout | `src/styles/global.css` |

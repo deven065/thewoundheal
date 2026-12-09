@@ -1,8 +1,8 @@
 import Icon from './Icon.jsx';
-import { business, emails, phones, site } from '../data/site.js';
+import { business, owner, phones, site } from '../data/site.js';
 
 const serviceLinks = [
-  { href: '#services', label: 'Wound Dressing & Debridement' },
+  { href: '#services', label: 'Wound Dressing & Bandage Change' },
   { href: '#bed-sore-care', label: 'Bed Sore Treatment' },
   { href: '#services', label: 'Nursing Care at Home' },
   { href: '#services', label: 'Post-Operative Care' },
@@ -10,7 +10,7 @@ const serviceLinks = [
 ];
 
 const companyLinks = [
-  { href: '#team', label: 'Our Team' },
+  { href: '#team', label: 'About Us' },
   { href: '#standards', label: 'Our Care Standards' },
   { href: '#how-it-works', label: 'How It Works' },
   { href: '#areas', label: 'Service Areas' },
@@ -30,7 +30,7 @@ export default function Footer({ compact = false }) {
             <div className="footer-grid">
               <div className="footer-brand">
                 <img src={site.logo} alt={site.name} width="121" height="64" />
-                <p>Wound care, nursing and physiotherapy at home across Pune, by a trained and doctor-guided team.</p>
+                <p>Wound dressing, nursing and physiotherapy at home across Pune. Founded and run by {owner.name}.</p>
                 {(business.address || business.hours || business.registration) && (
                   <ul className="footer-facts">
                     {business.address && <li><Icon name="pin" />{business.address}</li>}
@@ -50,9 +50,8 @@ export default function Footer({ compact = false }) {
               <div>
                 <h4>Contact</h4>
                 <ul className="footer-contact">
-                  <li><Icon name="phone" /><span>Call or WhatsApp<br /><a href={`tel:${phones.main.tel}`}>{phones.main.display}</a></span></li>
-                  <li><Icon name="mail" /><a href={`mailto:${emails.care.address}`}>{emails.care.address}</a></li>
-                  <li><Icon name="mail" /><a href={`mailto:${emails.support.address}`}>{emails.support.address}</a></li>
+                  <li><Icon name="phone" /><span>{owner.name}<br /><a href={`tel:${phones.main.tel}`}>{phones.main.display}</a></span></li>
+                  <li><Icon name="chat" /><a href={`https://wa.me/${phones.main.whatsapp}`} target="_blank" rel="noopener">WhatsApp {owner.name}</a></li>
                 </ul>
               </div>
             </div>

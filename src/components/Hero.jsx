@@ -1,5 +1,5 @@
 import Icon from './Icon.jsx';
-import { areas, business, phones, services, site, team } from '../data/site.js';
+import { areas, business, owner, phones, services, site, team } from '../data/site.js';
 
 function LineCard({ line, icon, color }) {
   return (
@@ -23,7 +23,7 @@ export default function Hero() {
             Expert <span className="hl">wound care</span> and nursing, <span className="hl-green">at home</span>.
           </h1>
           <p className="hero-lead">
-            Our trained nurses and physiotherapists come to your home for wound dressing, bed sore care,
+            Our trained nurses and physiotherapists come to your home for wound dressing and bandage changes, bed sore care,
             post-surgery recovery and rehabilitation. Every treatment follows your doctor's advice, so your
             family gets proper care without repeated hospital trips.
           </p>
@@ -46,7 +46,7 @@ export default function Hero() {
                 ? <img className="mini-avatar" src={lead.photo} alt="" width="44" height="44" />
                 : <span className="mini-avatar" aria-hidden="true">{lead.initials}</span>}
               <p>
-                Care coordinated by <strong>{lead.name}</strong>, {lead.role}, with a team of nurses and physiotherapists.
+                Founded and run by <strong>{lead.name}</strong>, who personally handles every booking, with a team of trained nurses and physiotherapists.
               </p>
             </div>
           )}
@@ -54,8 +54,8 @@ export default function Hero() {
 
         <aside className="hero-card" aria-label={`Contact ${site.name}`}>
           <div className="hero-card-head">
-            <h2>Speak to our care team</h2>
-            <p>Tell us about the patient and we'll arrange the right nurse or therapist.</p>
+            <h2>Speak to {owner.name}</h2>
+            <p>Tell him about the patient and he'll arrange the right nurse or therapist for a home visit.</p>
           </div>
           <div className="hero-card-body">
             <LineCard line={phones.main} icon="phone" color="blue" />
