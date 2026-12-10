@@ -76,7 +76,20 @@ export const trustPoints = [
 ];
 
 // `cta.phone` is a key of `phones`; `cta.href` is a link on the page.
+// `featured: true` shows the card full-width at the top. `fee` overrides the usual visit fee
+// (in Google's structured data) when a service is charged differently.
 export const services = [
+  {
+    icon: 'steth',
+    color: 'blue',
+    featured: true,
+    badge: 'Dr. Kharpude visits personally',
+    title: 'Doctor Visit at Home',
+    text: 'Dr. Kharpude comes to your home himself to examine the patient, so elderly and bedridden patients do not have to travel to a clinic.',
+    items: ['Check-up and examination at home', 'Prescription and treatment plan', 'Review of wounds, sores and recovery', 'Follow-up visits when needed'],
+    fee: 'Consultation fee confirmed when you book',
+    cta: { phone: 'main' },
+  },
   {
     icon: 'medical',
     color: 'blue',
@@ -129,6 +142,7 @@ export const services = [
 
 // Options shown in the booking form (requests go to the WhatsApp number above).
 export const bookingServices = [
+  { value: 'Doctor visit at home (Dr. Kharpude)' },
   { value: 'Wound dressing / bandage change' },
   { value: 'Bed sore treatment' },
   { value: 'Nursing care (IV, injections, catheter)' },
@@ -139,7 +153,7 @@ export const bookingServices = [
 
 export const steps = [
   { title: `Call or WhatsApp ${owner.name}`, text: "Share the patient's condition, location and any prescription or discharge summary." },
-  { title: 'We schedule a visit', text: `${owner.name} confirms a convenient time and assigns the right nurse or physiotherapist.` },
+  { title: 'We schedule a visit', text: `${owner.name} confirms a convenient time, then visits himself or sends the right nurse or physiotherapist.` },
   { title: 'Assessment & treatment', text: "Our professional assesses the patient at home and starts care as per the doctor's advice." },
   { title: 'Follow-up until healed', text: 'Regular visits track progress, and we keep you and the doctor informed.' },
 ];
@@ -157,7 +171,7 @@ export const team = [
   {
     initials: 'DK',
     name: owner.name,
-    bio: 'Dr. Kharpude leads the care at The Wound Heal. He takes every call himself, matches each patient with the right nurse or physiotherapist, and follows up with the family until the care is complete. He also looks after staff training, hygiene and the quality of every visit.',
+    bio: 'Dr. Kharpude leads the care at The Wound Heal. He takes every call himself, matches each patient with the right nurse or physiotherapist, and follows up with the family until the care is complete. He visits patients at home himself for check-ups and treatment plans, and looks after staff training, hygiene and the quality of every visit.',
   },
 ];
 
@@ -188,12 +202,16 @@ export const faqs = [
     a: `${owner.name} himself. He handles every enquiry personally, understands the patient's needs and arranges the visit.`,
   },
   {
+    q: 'Can a doctor visit the patient at home?',
+    a: `Yes. ${owner.name} visits patients at home himself for check-ups, prescriptions and treatment plans, and to review wounds and recovery. Call or WhatsApp ${phones.main.display} to book; the consultation fee is confirmed when you book.`,
+  },
+  {
     q: 'How much does a home visit cost?',
-    a: `The home visit fee is ${site.visitFee}. If the treatment needs dressing materials, medicines or other consumables, we will tell you the cost before using them.`,
+    a: `A nursing or physiotherapy home visit is ${site.visitFee}; the doctor's consultation fee is confirmed when you book. If the treatment needs dressing materials, medicines or other consumables, we will tell you the cost before using them.`,
   },
   {
     q: "Do I need a doctor's prescription?",
-    a: "For IV fluids, injections and medicines, yes. We give these only as advised by the patient's treating doctor. Please keep the prescription or discharge summary ready for the visit. For wound dressing and physiotherapy assessment, call us and we'll guide you.",
+    a: "For IV fluids, injections and medicines, yes. We give these only as prescribed by Dr. Kharpude or the patient's treating doctor. Please keep the prescription or discharge summary ready for the visit. For wound dressing and physiotherapy assessment, call us and we'll guide you.",
   },
   {
     q: 'Which areas do you cover?',

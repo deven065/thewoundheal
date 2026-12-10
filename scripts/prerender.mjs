@@ -32,7 +32,7 @@ const business_ = {
   logo: `${base}/TheWoundHeal.png`,
   image: `${base}/og-image.png`,
   description:
-    `Wound dressing, bandage change, bed sore care, home nursing and physiotherapy at home in ${site.city}. ` +
+    `Doctor home visits, wound dressing, bandage change, bed sore care, home nursing and physiotherapy at home in ${site.city}. ` +
     `Care led by ${owner.name}.`,
   telephone: phone,
   priceRange: `${site.visitFee} per home visit`,
@@ -62,9 +62,13 @@ const business_ = {
     itemListElement: services.map((s) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: s.title, description: s.text, areaServed: site.city },
-      price: visitFee,
-      priceCurrency: 'INR',
-      description: `${site.visitFee} home visit fee. Any materials or medicines are explained before use.`,
+      ...(s.fee
+        ? { description: s.fee }
+        : {
+            price: visitFee,
+            priceCurrency: 'INR',
+            description: `${site.visitFee} home visit fee. Any materials or medicines are explained before use.`,
+          }),
     })),
   },
   ...(testimonials.length
@@ -103,7 +107,7 @@ const homeGraph = [
     '@type': 'WebPage',
     '@id': `${base}/#webpage`,
     url: `${base}/`,
-    name: `Wound Dressing & Home Nursing in ${site.city} | ${site.name}`,
+    name: `Doctor Home Visit & Wound Care in ${site.city} | ${site.name}`,
     isPartOf: { '@id': ids.site },
     about: { '@id': ids.org },
     primaryImageOfPage: `${base}/og-image.png`,

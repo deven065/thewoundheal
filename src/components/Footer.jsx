@@ -2,6 +2,7 @@ import Icon from './Icon.jsx';
 import { business, owner, phones, site } from '../data/site.js';
 
 const serviceLinks = [
+  { href: '#services', label: 'Doctor Visit at Home' },
   { href: '#services', label: 'Wound Dressing & Bandage Change' },
   { href: '#bed-sore-care', label: 'Bed Sore Treatment' },
   { href: '#services', label: 'Nursing Care at Home' },
@@ -30,7 +31,7 @@ export default function Footer({ compact = false }) {
             <div className="footer-grid">
               <div className="footer-brand">
                 <img src={site.logo} alt={site.name} width="121" height="64" />
-                <p>Wound dressing, nursing and physiotherapy at home across Pune. Care led by {owner.name}.</p>
+                <p>Doctor visits, wound dressing, nursing and physiotherapy at home across Pune. Care led by {owner.name}.</p>
                 {(business.address || business.hours || business.registration) && (
                   <ul className="footer-facts">
                     {business.address && <li><Icon name="pin" />{business.address}</li>}

@@ -3,10 +3,29 @@ import SectionHead from './SectionHead.jsx';
 import { phones, services } from '../data/site.js';
 
 function ServiceCard({ service }) {
-  const { icon, color, title, text, items, cta } = service;
+  const { icon, color, title, text, items, cta, featured, badge } = service;
   const link = cta.phone
     ? { href: `tel:${phones[cta.phone].tel}`, label: `Call ${phones[cta.phone].display}` }
     : cta;
+
+  if (featured) {
+    return (
+      <article className="service-card featured reveal">
+        <div className="featured-intro">
+          <div className={`service-icon ${color}`}><Icon name={icon} /></div>
+          {badge && <span className="featured-badge">{badge}</span>}
+          <h3>{title}</h3>
+          <p>{text}</p>
+          <a className="card-link" href={link.href}>{link.label} <Icon name="arrow" /></a>
+        </div>
+        <ul className="checklist">
+          {items.map((item) => (
+            <li key={item}><Icon name="check" />{item}</li>
+          ))}
+        </ul>
+      </article>
+    );
+  }
 
   return (
     <article className="service-card reveal">
