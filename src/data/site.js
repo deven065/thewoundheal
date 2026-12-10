@@ -87,7 +87,6 @@ export const services = [
     title: 'Doctor Visit at Home',
     text: 'Dr. Kharpude comes to your home himself to examine the patient, so elderly and bedridden patients do not have to travel to a clinic.',
     items: ['Check-up and examination at home', 'Prescription and treatment plan', 'Review of wounds, sores and recovery', 'Follow-up visits when needed'],
-    fee: 'Consultation fee confirmed when you book',
     cta: { phone: 'main' },
   },
   {
@@ -203,11 +202,11 @@ export const faqs = [
   },
   {
     q: 'Can a doctor visit the patient at home?',
-    a: `Yes. ${owner.name} visits patients at home himself for check-ups, prescriptions and treatment plans, and to review wounds and recovery. Call or WhatsApp ${phones.main.display} to book; the consultation fee is confirmed when you book.`,
+    a: `Yes. ${owner.name} visits patients at home himself for check-ups, prescriptions and treatment plans, and to review wounds and recovery. The visit fee is ${site.visitFee}. Call or WhatsApp ${phones.main.display} to book.`,
   },
   {
     q: 'How much does a home visit cost?',
-    a: `A nursing or physiotherapy home visit is ${site.visitFee}; the doctor's consultation fee is confirmed when you book. If the treatment needs dressing materials, medicines or other consumables, we will tell you the cost before using them.`,
+    a: `Every home visit is ${site.visitFee}, whether it is a doctor's visit by ${owner.name} or a nursing or physiotherapy visit. If the treatment needs dressing materials, medicines or other consumables, we will tell you the cost before using them.`,
   },
   {
     q: "Do I need a doctor's prescription?",
