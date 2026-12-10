@@ -63,7 +63,7 @@ export default function Footer({ compact = false }) {
           </>
         )}
         <div className="footer-bottom" style={compact ? { marginTop: 0 } : undefined}>
-          <span>&copy; {year} {business.legalName || site.name} ({site.domain}). All rights reserved.</span>
+          <span suppressHydrationWarning>&copy; {year} {business.legalName || site.name} ({site.domain}). All rights reserved.</span>
           {compact ? <a href="/">Home</a> : <a href="/privacy-policy">Privacy Policy</a>}
         </div>
       </div>

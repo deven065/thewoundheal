@@ -20,7 +20,7 @@ export default function Hero() {
         <div>
           <span className="eyebrow"><span className="dot" />Home healthcare in {site.city}</span>
           <h1>
-            Expert <span className="hl">wound care</span> and nursing, <span className="hl-green">at home</span>.
+            Expert <span className="hl">wound care</span> and nursing <span className="hl-green">at home</span> in Pune.
           </h1>
           <p className="hero-lead">
             Our trained nurses and physiotherapists come to your home for wound dressing and bandage changes, bed sore care,

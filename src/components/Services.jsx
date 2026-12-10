@@ -29,7 +29,7 @@ export default function Services() {
       <div className="container">
         <SectionHead
           kicker="Our services"
-          title="Hospital-quality care, delivered to your home"
+          title="Home healthcare services in Pune"
           text="From a single dressing change to ongoing care for a bedridden family member, we plan treatment around the patient's condition and your doctor's instructions."
         />
         <div className="services-grid">

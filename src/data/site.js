@@ -8,7 +8,7 @@ export const site = {
   name: 'The Wound Heal',
   domain: 'thewoundheal.in',
   url: 'https://www.thewoundheal.in/',
-  logo: '/TheWoundHeal.png',
+  logo: '/logo.png', // header/footer logo (242x128); the full-size original is /TheWoundHeal.png
   visitFee: '₹500',
   city: 'Pune',
   emergencyNumber: '108',
