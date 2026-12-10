@@ -1,6 +1,6 @@
 import Icon from './Icon.jsx';
 import SectionHead from './SectionHead.jsx';
-import { modalities, team } from '../data/site.js';
+import { team } from '../data/site.js';
 
 function Avatar({ member }) {
   if (member.photo) {
@@ -41,11 +41,6 @@ export default function Team() {
               </article>
             );
           })}
-        </div>
-
-        <div className="equipment reveal">
-          <h3>Physiotherapy modalities we use</h3>
-          <ul>{modalities.map((m) => <li key={m}>{m}</li>)}</ul>
         </div>
       </div>
     </section>

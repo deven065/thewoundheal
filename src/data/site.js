@@ -161,8 +161,6 @@ export const team = [
   },
 ];
 
-export const modalities = ['TENS', 'IFT (Interferential Therapy)', 'Muscle Stimulation', 'PEMF Therapy', 'Exercise & Gait Training'];
-
 // "Our care standards": how every visit is carried out.
 export const careStandards = [
   { icon: 'shield', title: 'Sterile dressing technique', text: 'Clean hands, gloves and sterile materials for every wound we touch, to keep infection out.' },
